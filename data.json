@@ -1,0 +1,35 @@
+{
+  "app_id": "aigen-1774158616119",
+  "document_version": 1,
+  "sections": {
+    "app_settings": {
+      "primary_color": {
+        "type": "color",
+        "label": "Primary Color",
+        "value": "#00b7af"
+      },
+      "background_color": {
+        "type": "color",
+        "label": "Background Color",
+        "value": "#10181f"
+      },
+      "text_color": {
+        "type": "color",
+        "label": "Text Color",
+        "value": "#ffffff"
+      }
+    },
+    "content": {
+      "headline": {
+        "type": "text",
+        "label": "Headline",
+        "value": "Hello World"
+      },
+      "subtext": {
+        "type": "textarea",
+        "label": "Subtext",
+        "value": "Welcome to your new Skoop digital signage application."
+      }
+    }
+  }
+}

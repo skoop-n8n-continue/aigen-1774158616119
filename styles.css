@@ -1,0 +1,48 @@
+/* Skoop Signage Convention: No default values for data-driven properties in :root */
+:root {
+  /* Static layout values are OK here */
+  --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --transition-speed: 0.5s;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--background-color); /* Applied by JS from data.json */
+  color: var(--text-color); /* Applied by JS from data.json */
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+#app-container {
+  /* Start hidden to prevent flash of wrong styles */
+  opacity: 0;
+  transition: opacity var(--transition-speed) ease-in-out;
+  text-align: center;
+  padding: 2rem;
+}
+
+#app-container.loaded {
+  /* Revealed by JS after data is applied */
+  opacity: 1;
+}
+
+h1 {
+  font-size: 5rem;
+  color: var(--primary-color); /* Applied by JS from data.json */
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.5rem;
+  max-width: 600px;
+}
